@@ -1,0 +1,86 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.rowTwo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.itemsSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+}
+
+.itemsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+}
+
+.itemRow {
+  display: grid;
+  grid-template-columns: 1fr 90px 120px 36px;
+  gap: var(--space-2);
+  align-items: end;
+}
+
+.totalsBox {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-1);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-hairline);
+  font-variant-numeric: tabular-nums;
+}
+
+.totalLine {
+  display: flex;
+  justify-content: space-between;
+  width: 240px;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.grandTotal {
+  display: flex;
+  justify-content: space-between;
+  width: 240px;
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  padding-top: var(--space-1);
+  border-top: 1px solid var(--border-strong);
+}
+
+.errorMsg {
+  font-size: var(--text-xs);
+  color: var(--semantic-danger-text);
+}
+
+@media (max-width: 640px) {
+  .rowTwo {
+    grid-template-columns: 1fr;
+  }
+
+  .itemRow {
+    grid-template-columns: 1fr;
+  }
+}   
